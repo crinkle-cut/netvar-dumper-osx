@@ -1,0 +1,3 @@
+/Users/spritzerland/gelatin/netvar-dumper/build/CMakeFiles/netvar_dumper.dir
+/Users/spritzerland/gelatin/netvar-dumper/build/CMakeFiles/edit_cache.dir
+/Users/spritzerland/gelatin/netvar-dumper/build/CMakeFiles/rebuild_cache.dir

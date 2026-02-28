@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch x86_64 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -o libnetvar_dumper.dylib -install_name @rpath/libnetvar_dumper.dylib CMakeFiles/netvar_dumper.dir/src/main.cpp.o CMakeFiles/netvar_dumper.dir/src/dumper.cpp.o  -ldl
